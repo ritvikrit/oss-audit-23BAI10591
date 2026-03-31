@@ -6,11 +6,11 @@ Project Description
 This repository contains the shell scripting component of the Open Source Audit Capstone Project. [cite_start]Each script demonstrates fundamental Linux automation and philosophy[cite: 15, 248].
 
  [cite_start]Scripts Overview 
-1. **system_report.sh**: Displays system information, uptime, and kernel details.
-2. **package_check.sh**: Verifies if the chosen software (Python) is installed and prints its purpose.
-3. **dir_audit.sh**: Loops through system directories to check permissions and disk usage.
-4. **log_analyzer.sh**: Analyzes system logs for specific keywords like 'error'.
-5. **manifesto_gen.sh**: An interactive tool that generates a personalized open-source statement.
+1. system_report.sh: Displays system information, uptime, and kernel details.
+2. package_check.sh: Verifies if the chosen software (Python) is installed and prints its purpose.
+3. dir_audit.sh: Loops through system directories to check permissions and disk usage.
+4. log_analyzer.sh: Analyzes system logs for specific keywords like 'error'.
+5. manifesto_gen.sh: An interactive tool that generates a personalized open-source statement.
  How to Run
 1. Clone the repository.
 2. Grant execution permissions: `chmod +x *.sh`
