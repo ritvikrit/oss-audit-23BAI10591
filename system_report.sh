@@ -4,7 +4,7 @@
 # Course: Open Source Software [cite: 104]
 
 # --- Variables [cite: 105]
-STUDENT_NAME="[Your Name]"
+STUDENT_NAME="Ritvik Marwah"
 SOFTWARE_CHOICE="Python" # Based on your interest
 
 # System info using command substitution [cite: 99, 109]
